@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Borodada — Выбор даты и времени</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=DM+Sans:wght@700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <a class="logo" href="#" aria-label="На главную">BORODADA</a>
+
+      <nav aria-label="Основная навигация">
+        <ul class="nav-links">
+          <li><a href="#" class="nav-link">Услуги</a></li>
+          <li><a href="#" class="nav-link">Фото</a></li>
+          <li><a href="#" class="nav-link">Мастера</a></li>
+          <li><a href="#" class="nav-link">Отзывы</a></li>
+          <li><a href="#" class="nav-link">Контакты</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="steps" aria-label="Этапы записи">
+      <ol class="steps-list">
+        <li class="step"><span class="step-dot">1</span><span class="step-line"></span></li>
+        <li class="step"><span class="step-dot">2</span><span class="step-line"></span></li>
+        <li class="step"><span class="step-dot">3</span><span class="step-line"></span></li>
+        <li class="step step--done"><span class="step-dot">4</span><span class="step-line"></span></li>
+        <li class="step step--done"><span class="step-dot">5</span></li>
+      </ol>
+    </div>
+
+    <main class="main-content">
+      <section class="booking">
+        <div class="booking-header">
+          <button class="btn btn-back" type="button">← К выбору услуг</button>
+          <h1 class="title">На какую дату планируем?</h1>
+        </div>
+
+        <div class="booking-grid">
+          <article class="card calendar-card" aria-label="Календарь">
+            <div class="card-top">
+              <h2 class="card-title">Июнь 2025</h2>
+              <div class="month-controls">
+                <button class="icon-btn" type="button" aria-label="Предыдущий месяц">‹</button>
+                <button class="icon-btn" type="button" aria-label="Следующий месяц">›</button>
+              </div>
+            </div>
+
+            <div class="weekdays" aria-hidden="true">
+              <span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span>
+            </div>
+
+            <div class="days-grid">
+              <button class="day day--busy" type="button">26</button>
+              <button class="day day--busy" type="button">27</button>
+              <button class="day day--busy" type="button">28</button>
+              <button class="day day--busy" type="button">29</button>
+              <button class="day day--busy" type="button">30</button>
+              <button class="day day--busy" type="button">31</button>
+              <button class="day day--busy" type="button">1</button>
+
+              <button class="day" type="button">2</button>
+              <button class="day" type="button">3</button>
+              <button class="day" type="button">4</button>
+              <button class="day" type="button">5</button>
+              <button class="day" type="button">6</button>
+              <button class="day day--busy" type="button">7</button>
+              <button class="day day--busy" type="button">8</button>
+
+              <button class="day" type="button">9</button>
+              <button class="day" type="button">10</button>
+              <button class="day" type="button">11</button>
+              <button class="day" type="button">12</button>
+              <button class="day" type="button">13</button>
+              <button class="day" type="button">14</button>
+              <button class="day" type="button">15</button>
+
+              <button class="day" type="button">16</button>
+              <button class="day" type="button">17</button>
+              <button class="day" type="button">18</button>
+              <button class="day" type="button">19</button>
+              <button class="day" type="button">20</button>
+              <button class="day" type="button">21</button>
+              <button class="day" type="button">22</button>
+            </div>
+          </article>
+
+          <article class="card time-card" aria-label="Доступное время">
+            <h2 class="card-title">Доступное время</h2>
+            <div class="time-grid">
+              <button class="time-slot" type="button">10:00</button>
+              <button class="time-slot time-slot--busy" type="button">11:00</button>
+              <button class="time-slot" type="button">12:00</button>
+              <button class="time-slot time-slot--busy" type="button">13:00</button>
+              <button class="time-slot" type="button">14:00</button>
+              <button class="time-slot" type="button">15:00</button>
+              <button class="time-slot" type="button">16:00</button>
+              <button class="time-slot" type="button">17:00</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="booking-footer">
+          <p class="booking-note">Выберите удобную дату и время визита</p>
+          <button class="btn btn-primary" type="button">Ввести данные</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-cols">
+        <section class="footer-col">
+          <a class="logo" href="#" aria-label="На главную">BORODADA</a>
+          <p class="muted">Дружелюбное описание услуг</p>
+        </section>
+
+        <section class="footer-col">
+          <h3 class="footer-title">КОНТАКТЫ</h3>
+          <p class="contact-item"><span class="contact-icon">•</span>ул. Садовая, 15, Москва</p>
+          <p class="contact-item contact-phone"><span class="contact-icon">•</span>+7 (495) 123-45-67</p>
+        </section>
+
+        <section class="footer-col">
+          <h3 class="footer-title">РЕЖИМ РАБОТЫ</h3>
+          <p>Пн–Пт: 9:00 – 21:00</p>
+          <p>Сб–Вс: 10:00 – 19:00</p>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        <small>© 2026. Все права защищены.</small>
+        <a href="#" class="privacy-link">Политика конфиденциальности</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
