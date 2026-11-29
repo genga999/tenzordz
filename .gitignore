@@ -1,0 +1,109 @@
+# ==========================================
+# PyCharm и другие IDE / Редакторы
+# ==========================================
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Python (кэш, виртуальные окружения, тесты)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Виртуальные окружения
+venv/
+.venv/
+env/
+.env/
+ENV/
+venv.bak/
+env.bak/
+
+# Пакеты и сборка
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Тестирование и линтеры
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# Веб, Фронтенд и Node.js (JS / TS / CSS)
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Сборки фронтенда (React, Vue, Next.js и др.)
+.next/
+out/
+.nuxt/
+.cache/
+.parcel-cache/
+.vite/
+
+# ==========================================
+# Фреймворки Python (Django, Flask, FastAPI)
+# ==========================================
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+# Раскомментируйте строки ниже, если статику и медиа не нужно хранить в Git:
+# staticfiles/
+# media/
+
+# ==========================================
+# Переменные окружения и секреты (ВАЖНО!)
+# ==========================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets.json
+
+# ==========================================
+# Операционные системы (Windows, macOS, Linux)
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash-*
